@@ -17,6 +17,8 @@ npm run dev
 
 Open [http://localhost:5173](http://localhost:5173). The API is on port 4000. The client proxies `/api` to it.
 
+A hosted copy, with the same database and no install, is at [https://mounika-chukkala.github.io/overlap/](https://mounika-chukkala.github.io/overlap/).
+
 `npm run build` then `npm start` serves the built client and the API together at [http://localhost:4000](http://localhost:4000).
 
 - **Add your background** uploads a PDF or pasted text, or start from the demo profile.

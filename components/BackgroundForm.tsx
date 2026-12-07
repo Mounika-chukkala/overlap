@@ -67,12 +67,8 @@ export function BackgroundForm({
         applyText(await file.text());
         return;
       }
-      const body = new FormData();
-      body.append("file", file);
-      const response = await fetch("/api/parse", { method: "POST", body });
-      const data = (await response.json()) as { text?: string; error?: string };
-      if (!response.ok || !data.text) throw new Error(data.error || "Could not read that file.");
-      applyText(data.text);
+      const { readPdf } = await import("@/lib/read-pdf");
+      applyText(await readPdf(file));
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "Could not read that file.");
     } finally {
