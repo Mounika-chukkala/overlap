@@ -217,6 +217,15 @@ function Detail({
     onDraft({ ...built, tone: next, dirty: false, profileHash: hash });
   }
 
+  function regenerate() {
+    const built = buildDraft(profile, ranked, tone);
+    const unchanged = built.subject === subject && built.body === body;
+    const order: Tone[] = ["direct", "short", "warm"];
+    const next = unchanged ? order[(order.indexOf(tone) + 1) % order.length] : tone;
+    applyTone(next);
+    onToast(unchanged ? `Wrote the ${next} version.` : "Replaced the edits with a new draft.");
+  }
+
   const ownEmail = profile.email.trim();
   const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ownEmail) && !ownEmail.endsWith("@example.com");
   const mailBody = `This is a test to myself. It was not sent to ${founder.name}.\n\n${body}`;
@@ -404,7 +413,7 @@ function Detail({
           >
             Copy
           </button>
-          <button type="button" className="btn ghost" onClick={() => applyTone(tone)}>
+          <button type="button" className="btn ghost" onClick={regenerate}>
             Regenerate
           </button>
         </div>
