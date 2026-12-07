@@ -65,7 +65,7 @@ Two cases I cared about:
 
 Interests match only when the founder’s public background includes them. Nithin Kamath can match running. A football hobby does not get attached to a founder who has never mentioned it. The resume reader also ignores the word “education” as a heading, so every resume does not suddenly share an interest with anyone who has taught.
 
-The user confirms chips before ranking. The resume reader is a set of rules for known campuses, employers, skills, and cities. It misses names it has not been taught, and it says so.
+The user confirms chips before ranking. Colleges come from the education section and employers from the experience section. A heading such as “Education” is not treated as an interest.
 
 ## Tools and AI used
 
