@@ -1,0 +1,18 @@
+Aanya Iyer
+Bengaluru
+aanya.iyer@example.com
+
+I grew up in Chennai.
+
+Education
+B.Tech Computer Science, IIT Madras, 2025
+
+Experience
+Product Engineer Intern, Razorpay
+Built internal tools for payouts reconciliation.
+
+Skills
+TypeScript, React, Node.js, PostgreSQL
+
+Interests
+Football, open source

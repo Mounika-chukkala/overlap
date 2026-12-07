@@ -1,0 +1,874 @@
+{
+  "checkedAt": "2026-12-06",
+  "domains": {
+    "razorpay.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "groww.in": {
+      "ok": true,
+      "mx": [
+        "mailstream-bom.mxrecord.mx",
+        "mailstream-central.mxrecord.mx",
+        "mailstream-east.mxrecord.io",
+        "mailstream-eu1.mxrecord.io",
+        "mailstream-west.mxrecord.io",
+        "smtp.google.com"
+      ]
+    },
+    "cred.club": {
+      "ok": true,
+      "mx": [
+        "smtp.google.com"
+      ]
+    },
+    "zerodha.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "phonepe.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "cashfree.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com",
+        "smtp.google.com"
+      ]
+    },
+    "juspay.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "jupiter.money": {
+      "ok": true,
+      "mx": [
+        "jupitermoney.in.tmes-in.trendmicro.com"
+      ]
+    },
+    "dhan.co": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "fi.money": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "browserstack.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com",
+        "smtp.google.com"
+      ]
+    },
+    "postman.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "hasura.io": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "freshworks.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "chargebee.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "zoho.com": {
+      "ok": true,
+      "mx": [
+        "smtpin.zoho.com",
+        "smtpin2.zoho.com",
+        "smtpin3.zoho.com"
+      ]
+    },
+    "whatfix.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "meesho.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "zeptonow.com": {
+      "ok": true,
+      "mx": [
+        "smtp.google.com"
+      ]
+    },
+    "swiggy.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "inbound-smtp.us-east-1.amazonaws.com"
+      ]
+    },
+    "zomato.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "blinkit.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "urbancompany.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "olaelectric.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "atherenergy.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "lenskart.com": {
+      "ok": true,
+      "mx": [
+        "mxa-00ac8d01.gslb.pphosted.com",
+        "mxb-00ac8d01.gslb.pphosted.com"
+      ]
+    },
+    "sarvam.ai": {
+      "ok": true,
+      "mx": [
+        "smtp.google.com"
+      ]
+    },
+    "pixxel.space": {
+      "ok": true,
+      "mx": [
+        "smtp.google.com"
+      ]
+    },
+    "skyroot.in": {
+      "ok": true,
+      "mx": [
+        "skyroot-in-1.fortimailcloud.com",
+        "skyroot-in-2.fortimailcloud.com",
+        "skyroot-in.mail.protection.outlook.com"
+      ]
+    },
+    "ofbusiness.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "zetwerk.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "curefoods.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "delhivery.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "shiprocket.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "porter.in": {
+      "ok": true,
+      "mx": [
+        "mxa-00a5d002.gslb.pphosted.com",
+        "mxb-00a5d002.gslb.pphosted.com"
+      ]
+    },
+    "unacademy.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "pw.live": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "inbound.mailersend.net"
+      ]
+    },
+    "cult.fit": {
+      "ok": true,
+      "mx": [
+        "smtp.google.com"
+      ]
+    },
+    "practo.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "inmobi.com": {
+      "ok": true,
+      "mx": [
+        "inmobi-com.mail.protection.outlook.com"
+      ]
+    },
+    "sharechat.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "policybazaar.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "mx9.policybazaar.com",
+        "pbpartner.in.tmes-in.trendmicro.com"
+      ]
+    },
+    "navi.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com",
+        "inbound-smtp.us-east-1.amazonaws.com",
+        "mxa-00adad01.gslb.pphosted.com",
+        "mxb-00adad01.gslb.pphosted.com"
+      ]
+    },
+    "zeta.tech": {
+      "ok": true,
+      "mx": [
+        "zeta-tech.mail.protection.outlook.com"
+      ]
+    },
+    "pinelabs.com": {
+      "ok": true,
+      "mx": [
+        "pinelabs-com.mail.protection.outlook.com",
+        "pinelabs.in.tmes-in.trendmicro.com"
+      ]
+    },
+    "mobikwik.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "paytm.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com",
+        "aspmx4.googlemail.com",
+        "aspmx5.googlemail.com"
+      ]
+    },
+    "open.money": {
+      "ok": true,
+      "mx": [
+        "mail.open.money",
+        "mailstore1.secureserver.net",
+        "smtp.secureserver.net"
+      ]
+    },
+    "kreditbee.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "kissflow.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com",
+        "inbound-smtp.us-east-1.amazonaws.com",
+        "smtp.google.com"
+      ]
+    },
+    "capillarytech.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "clevertap.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "webengage.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "exotel.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "gupshup.io": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "darwinbox.com": {
+      "ok": true,
+      "mx": [
+        "darwinbox-com.mail.protection.outlook.com"
+      ]
+    },
+    "icertis.com": {
+      "ok": true,
+      "mx": [
+        "icertis-com.mail.protection.outlook.com"
+      ]
+    },
+    "druva.com": {
+      "ok": true,
+      "mx": [
+        "smtp.google.com"
+      ]
+    },
+    "mu-sigma.com": {
+      "ok": true,
+      "mx": [
+        "musigma-com0e.mail.protection.outlook.com"
+      ]
+    },
+    "infoedge.in": {
+      "ok": true,
+      "mx": [
+        "infoedge-in.mail.protection.outlook.com"
+      ]
+    },
+    "innovaccer.com": {
+      "ok": true,
+      "mx": [
+        "us-smtp-inbound-1.mimecast.com",
+        "us-smtp-inbound-2.mimecast.com"
+      ]
+    },
+    "sigtuple.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "pristyncare.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "pharmeasy.in": {
+      "ok": true,
+      "mx": [
+        "mxa-00a60201.gslb.pphosted.com",
+        "mxb-00a60201.gslb.pphosted.com"
+      ]
+    },
+    "biocon.com": {
+      "ok": true,
+      "mx": [
+        "mxa-00a1a601.gslb.pphosted.com",
+        "mxb-00a1a601.gslb.pphosted.com"
+      ]
+    },
+    "seruminstitute.com": {
+      "ok": true,
+      "mx": [
+        "mx-seruminstitute.logix.in"
+      ]
+    },
+    "yellow.ai": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "madstreetden.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "fractal.ai": {
+      "ok": true,
+      "mx": [
+        "fractal-ai.mail.protection.outlook.com"
+      ]
+    },
+    "agnikul.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "digantara.com": {
+      "ok": true,
+      "mx": [
+        "digantara-com.mail.protection.outlook.com"
+      ]
+    },
+    "ideaforge.co.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "log9materials.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "batterysmart.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "eulermotors.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "blackbuck.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "shadowfax.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "elasticrun.com": {
+      "ok": true,
+      "mx": [
+        "elasticrun-com.mail.protection.outlook.com"
+      ]
+    },
+    "bigbasket.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "oyorooms.com": {
+      "ok": true,
+      "mx": [
+        "oyorooms-com.mail.protection.outlook.com"
+      ]
+    },
+    "makemytrip.com": {
+      "ok": true,
+      "mx": [
+        "mx1.hc802-25.ap.iphmx.com",
+        "mx2.hc802-25.ap.iphmx.com"
+      ]
+    },
+    "bookmyshow.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com",
+        "aspmx4.googlemail.com",
+        "aspmx5.googlemail.com"
+      ]
+    },
+    "nykaa.com": {
+      "ok": true,
+      "mx": [
+        "mxa-00a39001.gslb.pphosted.com",
+        "mxb-00a39001.gslb.pphosted.com"
+      ]
+    },
+    "snapdeal.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "boat-lifestyle.com": {
+      "ok": true,
+      "mx": [
+        "mail.boat-lifestyle.com"
+      ]
+    },
+    "mamaearth.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "sugarcosmetics.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "wakefit.co": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "mx1.mailer91.com",
+        "mx2.mailer91.com"
+      ]
+    },
+    "licious.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "freshtohome.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "countrydelight.in": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "cardekho.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "vedantu.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "upgrad.com": {
+      "ok": true,
+      "mx": [
+        "smtp.google.com"
+      ]
+    },
+    "scaler.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "masaischool.com": {
+      "ok": true,
+      "mx": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    }
+  }
+}
